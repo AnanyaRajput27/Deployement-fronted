@@ -1,0 +1,59 @@
+{
+  "name": "replen-liquidity-privacy-shield",
+  "version": "1.0.0",
+  "description": "Liquidity Provider Privacy Shield for Uniswap v4 - Reduce information leakage from LP actions using hooks",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx http-server -p 3000 -o",
+    "dev": "npx live-server --port=3000 --open=index.html",
+    "build": "echo 'No build step required for static site'",
+    "preview": "npx serve .",
+    "lint": "echo 'Linting not configured'"
+  },
+  "keywords": [
+    "uniswap",
+    "v4",
+    "hooks",
+    "defi",
+    "liquidity",
+    "privacy",
+    "mev",
+    "ethereum",
+    "web3",
+    "dapp",
+    "hackmumbai",
+    "hackathon"
+  ],
+  "author": {
+    "name": "RepLen Team",
+    "email": "team@replen.io"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/replen-frontend.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/replen-frontend/issues"
+  },
+  "homepage": "https://replen.io",
+  "dependencies": {
+    "ethers": "^6.10.0",
+    "web3": "^4.5.0"
+  },
+  "devDependencies": {
+    "http-server": "^14.1.1",
+    "live-server": "^1.2.2",
+    "serve": "^14.2.1"
+  },
+  "engines": {
+    "node": ">=16.0.0",
+    "npm": ">=8.0.0"
+  },
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead",
+    "not ie 11"
+  ]
+}
